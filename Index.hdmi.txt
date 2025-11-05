@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AM Advanced Solutions</title>
+  <meta name="description" content="AM Advanced Solutions – Carpentry, Epoxy Flooring, Furniture & Plants in Johannesburg." />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background:#fff; color:#111; }
+    header { background:#0a1b4f; color:#fff; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; }
+    nav a { color:#fff; margin:0 10px; text-decoration:none; font-weight:bold; }
+    .hero { padding:60px 20px; text-align:center; background:#f8f9fb; }
+    .hero h1 { font-size:2.4rem; color:#0a1b4f; }
+    .hero p { margin-top:10px; font-size:1.05rem; }
+    .btn { display:inline-block; margin-top:20px; padding:12px 25px; background:#0a1b4f; color:#fff; text-decoration:none; border-radius:6px; }
+    section { padding:40px 20px; max-width:1100px; margin:auto; }
+    h2 { margin-bottom:15px; color:#0a1b4f; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .card { padding:18px; border:1px solid #eee; border-radius:10px; background:#fff; box-shadow:0 2px 6px rgba(10,27,79,0.04); }
+    .card img { width:100%; border-radius:8px; height:180px; object-fit:cover; }
+    .price { font-weight:bold; margin-top:8px; }
+    .footer { margin-top:40px; text-align:center; padding:20px; background:#0a1b4f; color:#fff; }
+    .whatsapp {position:fixed; bottom:20px; right:20px; background:#25D366; padding:12px 20px; color:#fff; border-radius:50px; text-decoration:none; font-weight:bold; }
+    .topbar-contact { font-size:0.9rem; }
+    .product-actions { margin-top:10px; display:flex; gap:8px; }
+    .tag { display:inline-block; padding:6px 10px; background:#eef3ff; color:#0a1b4f; border-radius:6px; font-size:0.9rem; }
+    form.contact-form { display:grid; gap:10px; max-width:480px; }
+    input, textarea, select { padding:10px; border:1px solid #ddd; border-radius:6px; width:100%; }
+  </style>
+</head>
+<body>
+<header>
+  <div style="display:flex;align-items:center;gap:12px;">
+    <svg width="48" height="48" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" style="background:#fff;border-radius:8px;">
+      <rect width="64" height="64" fill="white"/>
+      <polygon points="16,36 32,20 48,36 48,52 36,52 36,40 28,40 28,52 16,52" fill="#0a1b4f"/>
+      <circle cx="32" cy="18" r="8" fill="#d4af37"/>
+    </svg>
+    <div>
+      <div style="font-weight:bold">AM Advanced Solutions</div>
+      <div class="topbar-contact">Lenasia, Johannesburg • 067 198 1855</div>
+    </div>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#products">Plants & Furniture</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Custom Carpentry • Epoxy Flooring • Plants & Furniture</h1>
+  <p>Quality finishes and custom builds across Johannesburg & Gauteng — furniture, epoxy floors, and plants delivered locally.</p>
+  <a class="btn" href="#products">Shop Plants & Furniture</a>
+  <a class="btn" style="background:#2d6b2d;margin-left:10px" href="#contact">Get a Free Quote</a>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card"><h3>Carpentry</h3><p>Custom TV stands, kitchens, cupboards & woodwork. Built to measure with durable joinery.</p></div>
+    <div class="card"><h3>Epoxy Flooring</h3><p>Durable, luxury epoxy floors for homes & businesses — seamless, easy to clean and great looking.</p></div>
+    <div class="card"><h3>Home Improvement</h3><p>Ceilings, wall panelling, shelving and renovation finishes to modernise your space.</p></div>
+  </div>
+</section>
+
+<section id="products">
+  <h2>Plants & Furniture</h2>
+  <p>Below are sample items. Replace images, descriptions and prices with your actual inventory. We can wire this into a cart system or direct WhatsApp orders.</p>
+
+  <div class="grid">
+    <div class="card">
+      <img src="/assets/plant-placeholder1.jpg" alt="Snake plant" />
+      <h3>Snake Plant (Sansevieria)</h3>
+      <div class="price">R120</div>
+      <div class="product-actions">
+        <a class="btn" href="https://wa.me/27671981855?text=Hi%20I%20want%20to%20order%20the%20Snake%20Plant%20(R120)">Order on WhatsApp</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="/assets/furniture-placeholder1.jpg" alt="Custom TV stand" />
+      <h3>Custom TV Stand (1200mm)</h3>
+      <div class="price">R2,450</div>
+      <p>Solid wood TV stand, custom finishes available.</p>
+      <div class="product-actions">
+        <a class="btn" href="https://wa.me/27671981855?text=Hi%20I%20want%20to%20order%20the%20Custom%20TV%20Stand">Order on WhatsApp</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="/assets/plant-placeholder2.jpg" alt="Pothos" />
+      <h3>Pothos (Epipremnum)</h3>
+      <div class="price">R95</div>
+      <div class="product-actions">
+        <a class="btn" href="https://wa.me/27671981855?text=Hi%20I%20want%20to%20order%20the%20Pothos%20(R95)">Order on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Plants On Order Section -->
+<section id="plants">
+  <h2>Plants On Order</h2>
+  <p>We supply high-demand indoor & outdoor plants. Nationwide delivery available. Delivery fees from R80 depending on distance. No minimum order.</p>
+  <h3>Available Categories</h3>
+  <ul class="list-disc ml-5 mb-4">
+    <li>Indoor Decor Plants</li>
+    <li>Outdoor Garden Plants</li>
+    <li>Succulents</li>
+    <li>Herbs & Edible Plants</li>
+    <li>Tree Saplings</li>
+  </ul>
+  <h3>Plant Stands</h3>
+  <p>Custom wooden plant stands available — handcrafted to match your décor.</p>
+  <p>To order: Send us your plant type & stand preference via WhatsApp.</p>
+  <a class="btn" href="https://wa.me/27671981855" style="margin-top:10px; display:inline-block">Order Your Plants on WhatsApp</a>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <p>Photos of completed projects will be added here. Send me your images and I'll upload them.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact & Orders</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start">
+    <div>
+      <p>📍 Lenasia, Johannesburg<br>📞 <a href="tel:+27671981855">067 198 1855</a><br>📧 <a href="mailto:amadvslt@gmail.com">amadvslt@gmail.com</a></p>
+      <p>Open to delivery nationwide for plants & furniture. Installation services available for epoxy floors and carpentry projects.</p>
+    </div>
+    <div>
+      <form class="contact-form" action="/" method="POST">
+        <input name="name" placeholder="Your full name" required />
+        <input name="phone" placeholder="Phone (WhatsApp number)" required />
+        <select name="service">
+          <option value="quote">Request a quote</option>
+          <option value="order">Order product</option>
+          <option value="service">Book a service / installation</option>
+        </select>
+        <textarea name="message" rows="4" placeholder="Tell us what you need"></textarea>
+        <button class="btn" type="submit">Send Request</button>
+      </form>
+      <p style="font-size:0.9rem;margin-top:8px;color:#555">(This contact form will post to GitHub Pages only if you connect a form service like Formspree, Getform or use a serverless function.)</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">© 2025 AM Advanced Solutions</footer>
+<a class="whatsapp" href="https://wa.me/27671981855" target="_blank">WhatsApp</a>
+</body>
+</html>
